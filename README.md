@@ -46,7 +46,7 @@ First, you need to download the dataset using your Roboflow API key. Replace `"Y
 ```python
 from roboflow import Roboflow
 
-rf = Roboflow(api_key="X5ZyKI8HWiuYbeOgvlof") # Replace with your actual API key
+rf = Roboflow(api_key="XXXXX") # Replace with your actual API key
 
 project = rf.workspace("rjacaac1").project("ua-detrac-dataset-10k")
 dataset = project.version(1).download("yolov8")
